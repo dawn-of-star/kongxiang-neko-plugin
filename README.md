@@ -17,6 +17,9 @@
 
 Release 页面：<https://github.com/dawn-of-star/kongxiang-neko-plugin/releases>
 
+> **网络说明**：GitHub 的访问在全球范围内都可能波动，Release 下载失败请重试或换网络。
+> 插件包由 GitHub Actions 构建，产物本身是完整的；下载中断不代表包损坏。
+
 ### 开发者（源码运行）
 
 1. 把插件目录放到 N.E.K.O 源码的 `plugin/plugins/kongxiang_incremental/`
